@@ -151,6 +151,7 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |Hostname|Stratum|Location|Owner|Notes|
 |---|:---:|---|---|---|
 |[time.corvaglianetworks.com](https://time.corvaglianetworks.com)|2|All|[Corvaglia Networks](https://corvaglianetworks.com)|Anycast, IPv4 & IPv6|
+|[kh.ntp.sheepnet.org](https://sheepnet.org)|2|Cambodia|SheepNet|Phnom Penh, IPv4|
 |ntp.viarouge.net|2|France|Hubert Viarouge||
 |ntp1.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
 |ntp10.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA3, IPv4 & IPv6|
@@ -168,20 +169,23 @@ The following servers are known to be virtualized and may be less accurate. YMMV
 |ntp9.rdem-systems.com|2|France|[RDEM Systems](https://www.rdem-systems.com)|Equinix PA4, IPv4 & IPv6|
 |[ntp.gnpk.zip](https://gnpk.zip/ntp)|2|Germany|Gavin Phratsachack|Dusseldorf, IPv4 & IPv6|
 |time.mediaarchitectu.re|2|Germany|simontretter|IPv4 & IPv6|
-|[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)|3|Hong Kong|SheepLab|IPv4 & IPv6|
+|[hk.ntp.sheepnet.org](https://sheepnet.org)|2|Hong Kong|SheepNet|IPv4 & IPv6|
 |time.tidepeers.org|4|Hungary|tidepeers|Budapest, IPv4 & IPv6|
 |[ntp-jp.aki.sh](https://ntp-jp.aki.sh)|2|Japan|aki|Osaka, IPv4 & IPv6|
+|[mm.ntp.sheepnet.org](https://sheepnet.org)|2|Myanmar|SheepNet|Yangon, IPv4|
+|[pe.ntp.sheepnet.org](https://sheepnet.org)|2|Peru|SheepNet|Lima, IPv4|
 |[ntp-sg.aki.sh](https://ntp-sg.aki.sh)|2|Singapore|aki|IPv4 & IPv6|
 |ssh-dev.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
 |ssh.connect.biz|2|Singapore|Sanjeev Gupta|IPv4|
+|[za.ntp.sheepnet.org](https://sheepnet.org)|2|South Africa|SheepNet|Johannesburg, IPv4|
 |solarium.stellata.ch|2|Switzerland|stellata.ch||
 |beatquantum.com|2|UK|BeatQuantum|IPv4 & IPv6, Pure/Hybrid PQC NTS-KE|
 |[gingy.pavu.org](https://pavu.org/ntp/)|2|US|[Pavu Labs](https://pavu.org)|Silicon Valley, IPv4|
 |[ntp-us.aki.sh](https://ntp-us.aki.sh)|2|US|aki|Phoenix, IPv4 & IPv6|
-|[ntp-us.bitecart.net](https://sheeplab.bitecart.net)|2|US|SheepLab|Dallas, IPv4 & IPv6|
 |nts.dogporkcow.com|2|US|dogporkcow|US East|
 |[time.globalentry.systems](https://time.globalentry.systems)|2|US|Global Entry Systems|Chicago|
 |[time.xargs.org](https://time.xargs.org)|2|US|Michael Driscoll|IPv4 & IPv6|
+|[us.ntp.sheepnet.org](https://sheepnet.org)|2|US|SheepNet|Dallas, IPv4 & IPv6|
 
 ## Star History
 <a href="https://star-history.com/#jauderho/nts-servers&Timeline">

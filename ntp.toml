@@ -425,6 +425,10 @@ address = "time.corvaglianetworks.com"
 
 [[source]]
 mode = "nts"
+address = "kh.ntp.sheepnet.org"
+
+[[source]]
+mode = "nts"
 address = "ntp.viarouge.net"
 
 [[source]]
@@ -493,7 +497,7 @@ address = "time.mediaarchitectu.re"
 
 [[source]]
 mode = "nts"
-address = "ntp-hk.bitecart.net"
+address = "hk.ntp.sheepnet.org"
 
 [[source]]
 mode = "nts"
@@ -502,6 +506,14 @@ address = "time.tidepeers.org"
 [[source]]
 mode = "nts"
 address = "ntp-jp.aki.sh"
+
+[[source]]
+mode = "nts"
+address = "mm.ntp.sheepnet.org"
+
+[[source]]
+mode = "nts"
+address = "pe.ntp.sheepnet.org"
 
 [[source]]
 mode = "nts"
@@ -514,6 +526,10 @@ address = "ssh-dev.connect.biz"
 [[source]]
 mode = "nts"
 address = "ssh.connect.biz"
+
+[[source]]
+mode = "nts"
+address = "za.ntp.sheepnet.org"
 
 [[source]]
 mode = "nts"
@@ -533,10 +549,6 @@ address = "ntp-us.aki.sh"
 
 [[source]]
 mode = "nts"
-address = "ntp-us.bitecart.net"
-
-[[source]]
-mode = "nts"
 address = "nts.dogporkcow.com"
 
 [[source]]
@@ -546,4 +558,8 @@ address = "time.globalentry.systems"
 [[source]]
 mode = "nts"
 address = "time.xargs.org"
+
+[[source]]
+mode = "nts"
+address = "us.ntp.sheepnet.org"
 

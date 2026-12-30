@@ -103,6 +103,13 @@ servers:
   owner: '[Bolhinha](https://info.bolha.one/servicos/ntp/)'
   vm: false
 
+- hostname: '[kh.ntp.sheepnet.org](https://sheepnet.org)'
+  stratum: 2
+  location: Cambodia
+  owner: SheepNet
+  notes: Phnom Penh, IPv4
+  vm: true
+
 - hostname: '[time1.mbix.ca](https://time1.mbix.ca)'
   stratum: 1
   location: Canada
@@ -385,10 +392,10 @@ servers:
   notes: IPv4 & IPv6
   vm: false
 
-- hostname: '[ntp-hk.bitecart.net](https://sheeplab-hk.bitecart.net)'
-  stratum: 3
+- hostname: '[hk.ntp.sheepnet.org](https://sheepnet.org)'
+  stratum: 2
   location: Hong Kong
-  owner: SheepLab
+  owner: SheepNet
   notes: IPv4 & IPv6
   vm: true
 
@@ -404,6 +411,13 @@ servers:
   location: Japan
   owner: aki
   notes: Osaka, IPv4 & IPv6
+  vm: true
+
+- hostname: '[mm.ntp.sheepnet.org](https://sheepnet.org)'
+  stratum: 2
+  location: Myanmar
+  owner: SheepNet
+  notes: Yangon, IPv4
   vm: true
 
 - hostname: 1.nts.nothingtohide.nl
@@ -468,6 +482,13 @@ servers:
   owner: Rick Betting
   vm: false
 
+- hostname: '[pe.ntp.sheepnet.org](https://sheepnet.org)'
+  stratum: 2
+  location: Peru
+  owner: SheepNet
+  notes: Lima, IPv4
+  vm: true
+
 - hostname: '[0.ntp.bksp.in](https://0.ntp.bksp.in)'
   stratum: 2
   location: Russia
@@ -501,6 +522,13 @@ servers:
   owner: Sanjeev Gupta
   notes: GPS/PPS, IPv4 & IPv6
   vm: false
+
+- hostname: '[za.ntp.sheepnet.org](https://sheepnet.org)'
+  stratum: 2
+  location: South Africa
+  owner: SheepNet
+  notes: Johannesburg, IPv4
+  vm: true
 
 - hostname: ntp.movi2.net
   stratum: 1
@@ -724,10 +752,10 @@ servers:
   notes: Phoenix, IPv4 & IPv6
   vm: true
 
-- hostname: '[ntp-us.bitecart.net](https://sheeplab.bitecart.net)'
+- hostname: '[us.ntp.sheepnet.org](https://sheepnet.org)'
   stratum: 2
   location: US
-  owner: SheepLab
+  owner: SheepNet
   notes: Dallas, IPv4 & IPv6
   vm: true
 
